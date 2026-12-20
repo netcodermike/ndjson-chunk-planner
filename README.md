@@ -19,3 +19,7 @@ The planner serializes records as compact JSON with a trailing newline and packs
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `unusedBytes`
+
+Report spare byte capacity in each batch including newline costs. Input files support UTF-8 with or without a byte order mark.
